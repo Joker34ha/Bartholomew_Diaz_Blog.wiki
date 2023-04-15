@@ -30,7 +30,5 @@
 <li>Diaz's shipwreck off the coast of South Africa is believed to have been caused by a violent storm.</li>
 <li>Diaz was married and had two children.</li>
 </ul>
-</section>
-</main><footer>
-<p>Copyright &copy; 2023</p>
+
 </footer>
