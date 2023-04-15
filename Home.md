@@ -31,9 +31,6 @@
 <li>Diaz was married and had two children.</li>
 </ul>
 </section>
-<section>
-<h2>Image</h2>
-<img src="bartholomew-diaz.jpg" alt="Bartholomew Diaz" width="500" /></section>
 </main><footer>
 <p>Copyright &copy; 2023</p>
 </footer>
