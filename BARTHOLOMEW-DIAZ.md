@@ -30,5 +30,5 @@
 <li>Diaz's shipwreck off the coast of South Africa is believed to have been caused by a violent storm.</li>
 <li>Diaz was married and had two children.</li>
 </ul>
-
-</footer>
+<footer>
+	<p>HÉCTOR ÁLVAREZ JORGE &copy; 2023</p>
